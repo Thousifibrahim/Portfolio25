@@ -1,6 +1,6 @@
 # Portfolio 25
 
-A professional portfolio built with Angular to present software engineering experience, projects, and contact links.
+An Angular portfolio iteration retained for reference and source review.
 
 ## Stack
 
@@ -9,11 +9,11 @@ A professional portfolio built with Angular to present software engineering expe
 - SCSS and Bootstrap
 - RxJS
 
-## Infrastructure
+## Hosting relationship
 
-- Static Angular production build
-- Current public deployment: [https://thousif.netlify.app/](https://thousif.netlify.app/)
-- Netlify hosting and site configuration should remain separate from personal account details
+The public `Portfolio25` repository is an Angular portfolio iteration. The current live site is maintained from the separate private portfolio source and is hosted by Netlify under the ahilxdesigns account:
+
+[https://thousif.netlify.app/](https://thousif.netlify.app/)
 
 ## Local development
 
@@ -22,4 +22,4 @@ npm install
 npm start
 ```
 
-Use `npm run build` to generate the deployable Angular output.
+Before using this repository for production, resolve the route/component imports and validate the Angular production build. The current live deployment remains connected to the working private source.
